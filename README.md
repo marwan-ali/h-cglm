@@ -12,7 +12,7 @@ A five-parameter model trained by hand, on paper, with a ballpoint pen. Give it 
 
 You need paper and a pen. This repository contains no inference code, by design.
 
-1. Copy the weights onto paper with a pen: `16 8 4 2 1`. That is all of [`weights.txt`](weights.txt), 10 bytes. If you prefer to print, use [`H-CGLM-weights.pdf`](H-CGLM-weights.pdf).
+1. Print [`H-CGLM-weights.pdf`](H-CGLM-weights.pdf), or copy [`weights.txt`](weights.txt) by hand. It is 10 bytes.
 2. Pick a letter and find its five-digit code on the sheet.
 3. Multiply each digit by its weight and add the results.
 
@@ -22,7 +22,7 @@ k         0  1 0 1 1
 answer    8 + 2 + 1 = 11
 ```
 
-To train your own copy from random numbers, draw the tables by hand or print [`H-CGLM-training-sheet.pdf`](H-CGLM-training-sheet.pdf).
+To train your own copy from random numbers, print [`H-CGLM-training-sheet.pdf`](H-CGLM-training-sheet.pdf).
 
 ## Model card
 
@@ -35,7 +35,7 @@ To train your own copy from random numbers, draw the tables by hand or print [`H
 | Held-out accuracy | 21 of 21 |
 | Context window | 1 letter |
 | Hardware | One yellow ballpoint pen, two sheets of paper |
-| Energy used | One cup of Nescafé and five cigarettes |
+| Energy used | One cup of Nescafé |
 
 ## Training log
 
